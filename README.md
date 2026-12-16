@@ -1,6 +1,12 @@
-# gameprototype
+# GamePrototype (HeartbeatPrototype)
 
-A real-time, top-down survival prototype written in C++17, with a raylib desktop interface.
+A real-time, top-down stealth and survival prototype written in C++17, with a raylib desktop interface and a decoupled headless `game_core` library tested via CTest.
+
+- **Try on Windows:** [Download Windows x64 Release (v1.0.0)](https://github.com/BlankLemon23/HeartbeatPrototype/releases/tag/v1.0.0)
+
+<p align="center">
+  <img src="gameplay_preview.gif" alt="Gameplay demo: scanning, combat, stealth, decoy lure, and Molotov fire trap" width="760" />
+</p>
 
 Explore a mostly hidden map, use scans to reveal your surroundings, and use sound to draw enemies away from supplies or into a fire trap. Ammunition is limited, so clearing the level depends on stealth, positioning and crafted items.
 
